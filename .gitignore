@@ -46,3 +46,4 @@
 **/bitmap
 **/*.out
 compile_flags.txt
+main.cpp
